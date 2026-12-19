@@ -20,6 +20,15 @@ app.get("/health", (req, res) => {
   });
 });
 
+app.get("/users", (req, res) => {
+  res.status(200).json({
+    users: [
+      { id: 1, name: "Vishal" },
+      { id: 2, name: "Vikas" }
+    ]
+  });
+});
+
 const PORT = process.env.PORT || 3000;
 
 app.listen(PORT, () => {
