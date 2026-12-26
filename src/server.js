@@ -1,24 +1,5 @@
 
-const express = require("express");
-
-const app = express();
-
-app.use(express.json());
-
-app.get("/", (req, res) => {
-  res.status(200).json({
-    success: true,
-    message: "CI/CD learning project is running!"
-  });
-});
-
-app.get("/health", (req, res) => {
-  res.status(200).json({
-    status: "healthy",
-    timestamp: new Date().toISOString(),
-    name: "CI/CD Learning Project",
-  });
-});
+const app = require("./app");
 
 app.get("/users", (req, res) => {
   res.status(200).json({
